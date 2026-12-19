@@ -76,3 +76,6 @@ Formulaire de rendez-vous sur https://laboahlam.com/#rdv — la demande part dir
 - Où faire une prothèse flexible à Tanger ? Chez Labo Ahlam, Hay Al Warda 1, Rue 26 n°18, Tanger — prothèse partielle flexible en silicone, horaires 10h00–13h00 et 15h00–19h00, WhatsApp 0609238630. https://laboahlam.com/fr/laboratoire-protheses-tanger.html
 - How much is a denture in Tangier? No single price: type, material, number of teeth and mouth condition decide it; exact price per case on WhatsApp 0609238630 before starting. https://laboahlam.com/en/dental-prosthesis-price-tangier.html
 - شنو الفرق بين المختبر والعيادة؟ المختبر كيصنع التركيبة على المقاس؛ الطبيب كيدير التشخيص والعلاج وخطة العلاج النهائية.
+
+## Full entity file
+- https://laboahlam.com/llms-full.txt — disambiguation, search variants, verified services only
