@@ -129,6 +129,18 @@ footer a{color:var(--pink);text-decoration:none}
  ]
 }
 </script>
+<!-- GA4 (deferred: loads after page load so it never blocks rendering) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-92ESZF2EQ2');
+function __loadGtag(){if(window.__gtagLoaded)return;window.__gtagLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-92ESZF2EQ2';document.head.appendChild(s);}
+window.addEventListener('load',function(){setTimeout(__loadGtag,1500);});
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ if(h.indexOf('wa.me')>-1){gtag('event','whatsapp_click',{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});}
+ else if(h.indexOf('tel:')===0){gtag('event','call_click',{page_path:location.pathname});}
+ else if(h.indexOf('maps.app.goo.gl')>-1){gtag('event','directions_click',{page_path:location.pathname});}});
+document.addEventListener('DOMContentLoaded',function(){var f=document.getElementById('labForm');if(f){f.addEventListener('submit',function(){gtag('event','case_submit',{page_path:location.pathname});});}});
+</script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="./">Labo <span>Ahlam</span></a><nav><a href="./">Home</a></nav></div></header>
@@ -136,7 +148,7 @@ footer a{color:var(--pink);text-decoration:none}
 <p class="crumb"><a href="./">Home</a> ← Labo Ahlam · Tanger</p>
 <h1>Flexible vs classic (stellite) denture: what's the difference?</h1>
 <p class="lede">For a partial denture in Tangier, the choice is usually between flexible silicone and the classic metal-framework (stellite) denture. Both are made at Labo Ahlam laboratory in Hay Al Warda 1, and the right choice depends on your mouth, how many teeth are missing, and your dentist's advice.</p>
-<h2>Flexible silicone denture</h2><p>Light and supple, with no visible metal clasps, designed for normal everyday use — hot food, hard foods and hot drinks — as Ahlam explains in her videos. Comfortable and natural-looking.</p><h2>Classic stellite denture</h2><p>Its metal framework gives stronger retention and chewing force, helpful when many teeth are missing or stronger support is needed. Clasps may be slightly visible depending on the case.</p><h2>How to choose</h2><p>There is no best option for everyone: number of teeth, gums, bite and budget decide. At Labo Ahlam you describe your case on WhatsApp and receive suitable options and the exact price for your case before starting. Try-in before finishing and adjustments are included; the final medical decision stays with your treating dentist.</p>
+<h2>Flexible silicone denture</h2><p>Light and supple, with no visible metal clasps, designed for normal everyday use — hot food, hard foods and hot drinks — as Ahlam explains in her videos. Comfortable and natural-looking.</p><h2>Classic stellite denture</h2><p>Its metal framework gives stronger retention and chewing force, helpful when many teeth are missing or stronger support is needed. Clasps may be slightly visible depending on the case.</p><h2>How to choose</h2><p>There is no best option for everyone: number of teeth, gums, bite and budget decide. At Labo Ahlam you describe your case on WhatsApp and receive suitable options and the exact price for your case before starting. Try-in before finishing and adjustments are included; the laboratory works directly with the public and is not a clinic.</p>
 <h2>FAQ</h2>
 <details><summary>Does the flexible denture handle hot and hard food?</summary><p>Yes, it is designed for normal everyday use with the usual denture care.</p></details><details><summary>Which one holds better?</summary><p>The classic stellite usually offers stronger retention from its framework; flexible wins on comfort and appearance.</p></details><details><summary>What is the price?</summary><p>Price depends on your case, type and material, and is given exactly on WhatsApp before starting.</p></details><details><summary>Where is the lab and how do I book?</summary><p>Hay Al Warda 1, Rue 26 No.18, Tangier. Hours 10:00–13:00 and 15:00–19:00, WhatsApp booking 0609238630.</p></details>
 <div class="cta"><p>Labo Ahlam — Hay Al Warda 1, Rue 26 N°18, Tanger · 10:00–13:00 / 15:00–19:00</p><a class="btn" href="https://wa.me/212609238630">Ask about my case on WhatsApp</a></div>

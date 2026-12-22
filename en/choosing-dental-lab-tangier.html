@@ -80,7 +80,7 @@ footer a{color:var(--pink);text-decoration:none}
      "name": "Does the laboratory see patients directly?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, Labo Ahlam sees patients directly by WhatsApp appointment, and the final medical decision stays with your treating dentist."
+      "text": "Yes, Labo Ahlam works directly with the public by WhatsApp appointment; it is a laboratory that makes prostheses, not a clinic."
      }
     },
     {
@@ -121,6 +121,18 @@ footer a{color:var(--pink);text-decoration:none}
  ]
 }
 </script>
+<!-- GA4 (deferred: loads after page load so it never blocks rendering) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-92ESZF2EQ2');
+function __loadGtag(){if(window.__gtagLoaded)return;window.__gtagLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-92ESZF2EQ2';document.head.appendChild(s);}
+window.addEventListener('load',function(){setTimeout(__loadGtag,1500);});
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ if(h.indexOf('wa.me')>-1){gtag('event','whatsapp_click',{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});}
+ else if(h.indexOf('tel:')===0){gtag('event','call_click',{page_path:location.pathname});}
+ else if(h.indexOf('maps.app.goo.gl')>-1){gtag('event','directions_click',{page_path:location.pathname});}});
+document.addEventListener('DOMContentLoaded',function(){var f=document.getElementById('labForm');if(f){f.addEventListener('submit',function(){gtag('event','case_submit',{page_path:location.pathname});});}});
+</script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="./">Labo <span>Ahlam</span></a></div></header>
@@ -129,7 +141,7 @@ footer a{color:var(--pink);text-decoration:none}
 <p class="lede">A good dental prosthetics laboratory in Tangier is recognised by four things: a try-in before finishing, adjustments until comfortable, a clear price given before starting, and direct contact that explains without jargon. That is the method of Labo Ahlam laboratory, Hay Al Warda 1, run by Ahlam Magri Zerhouni.</p>
 <h2>1. Try-in before finishing</h2><p>The prosthesis should be tried in before it is finished: shape, shade and comfort are validated with you, not after.</p><h2>2. Adjustments included</h2><p>A new denture almost always needs small adjustments. Ask whether they are included until it feels comfortable.</p><h2>3. A clear price, upfront</h2><p>Price depends on your case, type and material — but it must be given exactly before starting, with no surprises. At Labo Ahlam that price arrives on WhatsApp after you describe your case.</p><h2>4. Direct contact that explains</h2><p>You should be able to ask questions simply, see real examples and understand your options: complete denture, flexible silicone partial, classic stellite, Snap-on Smile, night guard, ceramic crowns and veneers, tooth gems.</p>
 <h2>FAQ</h2>
-<details><summary>Does the laboratory see patients directly?</summary><p>Yes, Labo Ahlam sees patients directly by WhatsApp appointment, and the final medical decision stays with your treating dentist.</p></details><details><summary>Where is Labo Ahlam?</summary><p>Hay Al Warda 1, Rue 26 No.18, Tangier. Hours 10:00–13:00 and 15:00–19:00, WhatsApp 0609238630.</p></details><details><summary>How do I get my price?</summary><p>Describe your case on WhatsApp: you receive suitable options and the exact price before starting.</p></details>
+<details><summary>Does the laboratory see patients directly?</summary><p>Yes, Labo Ahlam works directly with the public by WhatsApp appointment; it is a laboratory that makes prostheses, not a clinic.</p></details><details><summary>Where is Labo Ahlam?</summary><p>Hay Al Warda 1, Rue 26 No.18, Tangier. Hours 10:00–13:00 and 15:00–19:00, WhatsApp 0609238630.</p></details><details><summary>How do I get my price?</summary><p>Describe your case on WhatsApp: you receive suitable options and the exact price before starting.</p></details>
 <div class="cta"><p>Labo Ahlam — Hay Al Warda 1, Rue 26 N°18, Tanger · 10:00–13:00 / 15:00–19:00</p><a class="btn" href="https://wa.me/212609238630">Ask my question on WhatsApp</a></div>
 </main>
 <footer><div class="wrap">Labo Ahlam · <a href="https://laboahlam.com/">laboahlam.com</a> · WhatsApp 0609238630</div></footer>

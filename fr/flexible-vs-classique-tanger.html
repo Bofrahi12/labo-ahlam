@@ -129,6 +129,18 @@ footer a{color:var(--pink);text-decoration:none}
  ]
 }
 </script>
+<!-- GA4 (deferred: loads after page load so it never blocks rendering) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-92ESZF2EQ2');
+function __loadGtag(){if(window.__gtagLoaded)return;window.__gtagLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-92ESZF2EQ2';document.head.appendChild(s);}
+window.addEventListener('load',function(){setTimeout(__loadGtag,1500);});
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+ if(h.indexOf('wa.me')>-1){gtag('event','whatsapp_click',{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});}
+ else if(h.indexOf('tel:')===0){gtag('event','call_click',{page_path:location.pathname});}
+ else if(h.indexOf('maps.app.goo.gl')>-1){gtag('event','directions_click',{page_path:location.pathname});}});
+document.addEventListener('DOMContentLoaded',function(){var f=document.getElementById('labForm');if(f){f.addEventListener('submit',function(){gtag('event','case_submit',{page_path:location.pathname});});}});
+</script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="./">Labo <span>Ahlam</span></a><nav><a href="./">Accueil</a></nav></div></header>
@@ -136,7 +148,7 @@ footer a{color:var(--pink);text-decoration:none}
 <p class="crumb"><a href="./">Accueil</a> ← Labo Ahlam · Tanger</p>
 <h1>Prothèse flexible ou classique (stellite) : quelle différence ?</h1>
 <p class="lede">Pour une prothèse partielle à Tanger, le choix se fait souvent entre la flexible en silicone et la classique à châssis métallique (stellite). Les deux sont fabriquées au laboratoire Labo Ahlam, Hay Al Warda 1, et le bon choix dépend de votre bouche, du nombre de dents manquantes et de l'avis de votre dentiste.</p>
-<h2>La prothèse flexible en silicone</h2><p>Légère et souple, sans crochets métalliques visibles, conçue pour l'usage quotidien normal — repas chauds, aliments durs et boissons chaudes — comme l'explique Ahlam dans ses vidéos. Confortable et naturelle.</p><h2>La prothèse classique (stellite)</h2><p>Son châssis métallique apporte tenue et force de mastication supérieures, utile quand les dents manquantes sont nombreuses ou qu'un appui renforcé est nécessaire. Les crochets peuvent être légèrement visibles selon le cas.</p><h2>Comment choisir ?</h2><p>Il n'y a pas de meilleure option pour tout le monde : nombre de dents, gencives, occlusion et budget décident. Chez Labo Ahlam, vous décrivez votre cas sur WhatsApp et recevez les options adaptées et le prix exact de votre cas avant de commencer. Essayage avant finition et ajustements inclus ; la décision médicale finale reste avec votre dentiste traitant.</p>
+<h2>La prothèse flexible en silicone</h2><p>Légère et souple, sans crochets métalliques visibles, conçue pour l'usage quotidien normal — repas chauds, aliments durs et boissons chaudes — comme l'explique Ahlam dans ses vidéos. Confortable et naturelle.</p><h2>La prothèse classique (stellite)</h2><p>Son châssis métallique apporte tenue et force de mastication supérieures, utile quand les dents manquantes sont nombreuses ou qu'un appui renforcé est nécessaire. Les crochets peuvent être légèrement visibles selon le cas.</p><h2>Comment choisir ?</h2><p>Il n'y a pas de meilleure option pour tout le monde : nombre de dents, gencives, occlusion et budget décident. Chez Labo Ahlam, vous décrivez votre cas sur WhatsApp et recevez les options adaptées et le prix exact de votre cas avant de commencer. Essayage avant finition et ajustements inclus ; le laboratoire travaille directement avec le public et n'est pas une clinique.</p>
 <h2>FAQ</h2>
 <details><summary>La flexible supporte-t-elle les repas chauds et durs ?</summary><p>Oui, elle est conçue pour l'usage quotidien normal, avec l'entretien habituel d'une prothèse.</p></details><details><summary>Laquelle tient le mieux ?</summary><p>La classique à stellite offre généralement une tenue supérieure grâce à son châssis ; la flexible gagne en confort et en esthétique.</p></details><details><summary>Quel est le prix ?</summary><p>Le prix dépend du cas, du type et du matériau ; il vous est donné exactement sur WhatsApp avant de commencer.</p></details><details><summary>Où est le laboratoire et comment réserver ?</summary><p>Hay Al Warda 1, Rue 26 N°18, Tanger. Horaires 10h00–13h00 et 15h00–19h00, réservation WhatsApp 0609238630.</p></details>
 <div class="cta"><p>Labo Ahlam — Hay Al Warda 1, Rue 26 N°18, Tanger · 10:00–13:00 / 15:00–19:00</p><a class="btn" href="https://wa.me/212609238630">Demander pour mon cas sur WhatsApp</a></div>
